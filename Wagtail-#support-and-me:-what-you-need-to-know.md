@@ -1,6 +1,6 @@
 Hi! If you're reading this, you've probably seen me answering questions on [Wagtail's #support Slack channel](http://docs.wagtail.io/en/stable/support.html#slack). While I'm keen to help as many people as possible, please appreciate that I am busy, and burnout is a real thing.
 
-In general: I will respond to questions if I can answer them in a one-line response without digging into code or documentation. Sometimes, at my discretion, I'll get involved in deeper questions, but that will be the exception, not the rule.
+The time I have available for support varies greatly, but most of the time, I will respond to questions if I can answer them in a one-line response without digging into code or documentation.
 
 If it looks like I'm answering everyone's question except yours, it probably means your question is not something I can answer in a one-liner. You can increase your chances of a response by keeping your question as detailed and specific as possible:
 
