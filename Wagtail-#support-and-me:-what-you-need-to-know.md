@@ -10,7 +10,7 @@ If it looks like I'm answering everyone's question except yours, it probably mea
 
 No guarantees, though - it might be a part of Wagtail that I don't have expertise on, or maybe there is just no simple answer.
 
-**I will not answer support questions directed to me personally**, via direct message, email or @-message. (@-messaging me to follow up on a conversation I'm already part of is fine - but even then, I can't promise a response.) If I'm not responding to an open question on #support, there is a good reason for that as explained above. Approaching me directly will not get you an answer faster - it will just interrupt my regular work, and I don't appreciate that.
+**I will not answer support questions directed to me personally**, via direct message, email or @-message. (@-messaging me to follow up on a conversation I'm already part of is fine - but even then, I can't promise a response.) If you've posted on #support, I have probably seen it, or I'll see it soon. Approaching me directly will not get you an answer faster. As explained above, there may be all kinds of reasons why I don't answer, but I can promise that the reason is definitely not "you didn't interrupt me loudly enough".
 
 If your question absolutely, positively has to be answered by me, you can [sign up for a Wagtail support package](https://torchbox.com/wagtail-cms/support/) with Torchbox, my employer. As of December 2019, these start from $1k per month, which I understand is going to be out of reach for most casual tinkerers and individual developers. Sorry, but there's only a finite amount of attention I can give, and if you want to jump the queue, it comes at a price...
 
