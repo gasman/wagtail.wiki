@@ -5,6 +5,7 @@ The time I have available for support varies greatly, but most of the time, I wi
 If it looks like I'm answering everyone's question except yours, it probably means your question is not something I can answer in a one-liner. You can increase your chances of a response by keeping your question as detailed and specific as possible:
 
  * Don't say "it doesn't work" - give the actual error message.
+ * Include the relevant piece of code you're having problems with - it's hard for me to debug code I haven't seen.
  * Avoid using vague terms that can refer to lots of different things throughout Wagtail, like "how do I add an item to a menu" - I don't want to play guessing games to find out what your real question is.
  * For more advice, see [Stack Overflow's "How do I ask a good question?"](https://stackoverflow.com/help/how-to-ask) and [Eric Raymond's "How To Ask Questions The Smart Way"](http://www.catb.org/~esr/faqs/smart-questions.html).
 
